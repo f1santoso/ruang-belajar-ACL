@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resources · Ruang Belajar AI Creator Labs</title>
+  <meta name="description" content="Kumpulan kelas belajar AI dari AI Creator Labs, tersusun per kategori.">
+  <meta name="theme-color" content="#07080f">
+  <link rel="icon" type="image/png" href="assets/img/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-inner" data-page="resources">
+  <a class="skip-link" href="#main">Langsung ke konten</a>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg-visual"></div>
+    <div class="bg-overlay"></div>
+    <div class="bg-grain"></div>
+    <canvas class="particles"></canvas>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html" aria-label="Kembali ke beranda Ruang Belajar">
+        <img src="assets/img/logo-horizontal.png" alt="AI Creator Labs" width="99" height="30">
+      </a>
+      <nav class="tabs" aria-label="Navigasi utama">
+          <a class="tab" href="resources.html" aria-current="page">Resources</a>
+          <a class="tab" href="knowledges.html">Knowledges</a>
+          <a class="tab" href="articles.html">Articles</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Beranda</a><span aria-hidden="true">/</span><span>Resources</span></nav>
+      <span class="eyebrow left">Resources</span>
+      <h1 class="page-title">Kumpulan <em>kelas</em></h1>
+      <p class="page-lede">Semua kelas belajar di AI Creator Labs, dari fondasi konten sampai otomasi dengan AI agent. Pilih kategori atau cari topik yang kamu butuhkan.</p>
+    </div>
+    <div class="toolbar">
+      <label class="field"><span class="sr-only">Cari kelas</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Cari kelas, mentor, atau topik…" autocomplete="off"></label>
+      <label class="select"><span class="sr-only">Urutkan kelas</span><select id="sort"><option value="kurikulum">Urutan kurikulum</option><option value="terbaru">Terbaru</option><option value="az">A–Z</option></select></label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <nav class="cat-nav" id="cat-nav" aria-label="Lompat ke kategori"></nav>
+    <div id="content"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© <span id="year">2026</span> AI Creator Labs · <a href="index.html">Ruang Belajar</a></span>
+      <span>Sebagian isi portal ini masih berupa contoh.</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

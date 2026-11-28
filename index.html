@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruang Belajar · AI Creator Labs</title>
+  <meta name="description" content="Portal belajar AI dari AI Creator Labs. Materi, video, dan tulisan pilihan untuk yang belajar AI dengan serius.">
+  <meta name="theme-color" content="#07080f">
+  <link rel="icon" type="image/png" href="assets/img/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="home" data-page="home">
+  <a class="skip-link" href="#ask-input">Langsung ke pencarian</a>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg-visual"></div>
+    <div class="bg-overlay"></div>
+    <div class="bg-grain"></div>
+    <canvas class="particles"></canvas>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html" aria-label="AI Creator Labs, Ruang Belajar">
+        <img src="assets/img/logo-horizontal.png" alt="AI Creator Labs" width="99" height="30">
+      </a>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow reveal">AI Creator Labs · Portal Belajar</span>
+
+      <h1 class="hero-title reveal d1">Ruang <em>Belajar</em></h1>
+
+      <p class="hero-lede reveal d2">Materi, video, dan tulisan pilihan untuk yang belajar AI dengan serius.</p>
+
+      <nav class="tabs reveal d3" aria-label="Navigasi utama">
+        <a class="tab" href="resources.html">Resources</a>
+        <a class="tab" href="knowledges.html">Knowledges</a>
+        <a class="tab" href="articles.html">Articles</a>
+      </nav>
+
+      <div class="chips reveal d4" id="chips" aria-label="Topik populer"></div>
+
+      <form class="ask reveal d5" id="ask-form" role="search" autocomplete="off">
+        <label for="ask-input" class="sr-only">Cari materi belajar</label>
+        <svg class="ask-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.9L19 9.7l-4.9 1.8L12 16.4l-1.8-4.9L5 9.7l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+        <input id="ask-input" type="search" name="q" placeholder="Mau belajar apa hari ini?" enterkeyhint="search">
+        <button class="ask-send" type="submit" aria-label="Cari">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        </button>
+      </form>
+      <div class="results" id="results" aria-live="polite" hidden></div>
+      <p class="ask-hint reveal d5">Coba ketik <em>Claude</em>, <em>CapCut</em>, <em>niche</em>, atau <em>otomasi</em>.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© <span id="year">2026</span> AI Creator Labs · Ruang Belajar</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
